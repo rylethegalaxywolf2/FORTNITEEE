@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battle Royale Prototype</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+
+<div id="loadingScreen">
+  <h1>BATTLE ROYALE</h1>
+  <div class="loadingBar">
+    <div class="loadingFill"></div>
+  </div>
+</div>
+
+<div id="hud">
+  <div id="healthContainer">
+    <div id="healthBar"></div>
+    <div id="shieldBar"></div>
+  </div>
+
+  <div id="inventory">
+    <div class="slot active"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+  </div>
+
+  <div id="crosshair"></div>
+
+  <div id="fpsCounter">FPS: 0</div>
+</div>
+
+<div id="settingsMenu" class="hidden">
+  <h2>SETTINGS</h2>
+
+  <label>
+    Render Distance
+    <input type="range" id="renderDistance" min="1" max="5" value="3">
+  </label>
+
+  <label>
+    Mouse Sensitivity
+    <input type="range" id="mouseSensitivity" min="1" max="100" value="50">
+  </label>
+
+  <label>
+    Master Volume
+    <input type="range" id="masterVolume" min="0" max="100" value="100">
+  </label>
+
+  <button id="closeSettings">Close</button>
+</div>
+
+<script type="module" src="main.js"></script>
+
+</body>
+</html>

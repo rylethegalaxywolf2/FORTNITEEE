@@ -1,0 +1,82 @@
+* {
+  height: 18px;
+  border-radius: 10px;
+  margin-top: 6px;
+}
+
+#healthBar {
+  width: 100%;
+  background: #2ecc71;
+}
+
+#shieldBar {
+  width: 80%;
+  background: #3498db;
+}
+
+#inventory {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.slot {
+  width: 70px;
+  height: 70px;
+  border: 2px solid rgba(255,255,255,0.4);
+  background: rgba(0,0,0,0.5);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.slot.active {
+  border-color: gold;
+}
+
+#crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  transform: translate(-50%, -50%);
+}
+
+#fpsCounter {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: white;
+}
+
+#settingsMenu {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background: rgba(0,0,0,0.9);
+  color: white;
+  padding: 25px;
+  border-radius: 20px;
+  z-index: 20;
+}
+
+#settingsMenu.hidden {
+  display: none;
+}
+
+#settingsMenu label {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+#settingsMenu input {
+  margin-top: 10px;
+}
